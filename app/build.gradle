@@ -1,0 +1,22 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.kafrdrian.derby"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.kafrdrian.derby"
+        minSdk 23
+        targetSdk 35
+        versionCode 15
+        versionName "15.0"
+    }
+}
+
+android.applicationVariants.all { variant ->
+    variant.outputs.all {
+        outputFileName = "ديربي كفردريان.apk"
+    }
+}
